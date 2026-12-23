@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Core Collapse — Hyper-Casual Mobile Game</title>
+  <title>Argsfried — Indie Mobile Games</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -55,10 +55,17 @@
       border-radius: 12px;
       padding: 2rem;
       text-align: left;
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
       border: 1px solid rgba(255,255,255,0.06);
     }
     .card h2 { font-size: 1.3rem; margin-bottom: 0.75rem; color: var(--accent); }
+    .game-item {
+      padding: 1rem 0;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .game-item:first-of-type { border-top: none; padding-top: 0.25rem; }
+    .game-item h3 { font-size: 1.15rem; margin-bottom: 0.25rem; }
+    .game-item p { color: var(--muted); font-size: 0.95rem; }
     .links {
       display: flex;
       flex-wrap: wrap;
@@ -93,13 +100,17 @@
 </head>
 <body>
   <main>
-    <span class="badge">Mobile Arcade Game</span>
-    <h1>Core Collapse</h1>
-    <p class="subtitle">Fast-paced hyper-casual action built for quick sessions, sharp reflexes, and high scores.</p>
+    <span class="badge">Indie Game Developer</span>
+    <h1>Argsfried</h1>
+    <p class="subtitle">Independent mobile games built for quick sessions, sharp reflexes, and fun arcade gameplay.</p>
 
     <div class="card">
-      <h2>About the Game</h2>
-      <p><strong>Core Collapse</strong> is an independent mobile game developed by Angelo Magtoto. Designed for Android, it offers simple pick-up-and-play mechanics that get progressively more intense as you push your score higher.</p>
+      <h2>Games</h2>
+      <div class="game-item">
+        <h3>Core Collapse</h3>
+        <p>Fast-paced hyper-casual arcade action built for quick sessions and high scores on Android.</p>
+      </div>
+      <!-- Add future games right here -->
     </div>
 
     <div class="links">
@@ -110,7 +121,7 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Angelo Magtoto. All rights reserved.</p>
+    <p>&copy; 2026 Argsfried. All rights reserved.</p>
     <p style="margin-top: 0.5rem;">
       <a href="index.html">Home</a> &bull;
       <a href="privacy-policy.html">Privacy Policy</a> &bull;
